@@ -1,0 +1,6 @@
+{
+  "name": "TalentBridge",
+  "description": "Premium job marketplace offering modern matching, real-time message exchange, client-side persistence, and custom dashboards for freelancers, companies, recruiters, and agencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
